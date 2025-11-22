@@ -1,0 +1,9 @@
+cv_env/
+module_2/images/
+
+
+cv/env/bin/
+cv/env/lib/
+cv/env/include/
+
+pyvenv.cfg
